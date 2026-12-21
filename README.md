@@ -5,6 +5,15 @@ This theme rebuilds the October CMS demo with [RatMD.Laika](https://github.com/R
 and [laika.js](https://github.com/RatMD/laika.js). Start with a familiar page, then open its Vue
 file to see how October supplies the data and Vue renders it.
 
+Visit [laika.works](laika.works) for more details.
+
+- [RatMD.Laika](https://github.com/RatMD/laika-plugin) (OctoberCMS Plugin) 
+- [@rat.md/laika](https://github.com/RatMD/laika.js) (TypeScript library) 
+- [RatMD.Laika](https://github.com/RatMD/laika-theme) (OctoberCMS Demo Template) 
+
+> [!CAUTION]
+> The Laika project is still experimental. Check for breaking changes before upgrading.
+
 ## Features
 
 - Follow the **home page** from its October route to a shared Vue layout.
