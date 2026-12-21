@@ -7,6 +7,8 @@ meta_title = "Wiki"
 [collection wiki]
 handle = "Page\Article"
 paginate = first
+relations[] = external_links
+relations[] = banner
 
 [resources]
 vars[activeNavLink] = 'wiki'

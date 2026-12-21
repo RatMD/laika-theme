@@ -8,7 +8,7 @@
                 <template v-if="props.block.list_items">
                     <ul class="list-inline list-with-ticks py-2">
                         <li v-for="(item, idx) in props.block.list_items" :key="idx" class="list-inline-item">
-                            {{ item.text }}
+                            {{ idx ? ' ' : '' }}{{ item.text }}
                         </li>
                     </ul>
                 </template>

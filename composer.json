@@ -1,5 +1,6 @@
 {
     "name": "ratmd/laika-theme",
+    "version": "0.1.2",
     "type": "october-theme",
     "description": "Demo October CMS theme, rewritten for LAIKA.",
     "keywords": ["october", "cms", "demo", "theme"],
@@ -21,7 +22,8 @@
     ],
     "require": {
         "php": "^8.4",
-        "composer/installers": "~1.0"
+        "composer/installers": "~1.0",
+        "ratmd/laika-plugin": "^0.1.2"
     },
     "extra": {
         "branch-alias": {

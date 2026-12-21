@@ -1,6 +1,14 @@
 <october>
 description = "Blog layout"
 
+[collection blogArchives]
+handle = "Blog\Post"
+where[] = "select,[published_at_year,published_at_month]"
+where[] = "groupBy,published_at_year,published_at_month"
+where[] = "orderBy,published_at_year,desc"
+where[] = "orderBy,published_at_month,desc"
+where[] = "limit,24"
+
 [backendLink]
 
 [sitePicker]

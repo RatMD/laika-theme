@@ -52,10 +52,10 @@ vars[activeNavLink] = 'blog'
                             </a>
                         </div>
                         <div class="meta-item px-2">
-                            &bull;
+                            &nbsp;&bull;&nbsp;
                         </div>
                         <div class="meta-item text-icon text-icon-date" v-dayjs="post.published_at_date">
-                            D. MM YYYY
+                            D MMM YYYY
                         </div>
                     </div>
                 </div>

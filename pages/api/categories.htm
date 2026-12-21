@@ -1,0 +1,26 @@
+##
+url = "/api/blog/categories"
+layout = "api"
+
+[collection categories]
+handle = "Blog\Category"
+==
+{#
+    GET /api/blog/categories
+    ========================
+    Returns all blog categories.
+
+    Example: /api/blog/categories
+#}
+{% set data = collect() %}
+{% for category in categories %}
+    {% do data.push({
+        id: category.id,
+        title: category.title,
+        slug: category.slug
+    }) %}
+{% endfor %}
+
+{% do response({
+    data: data
+}) %}

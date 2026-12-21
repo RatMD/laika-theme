@@ -7,6 +7,7 @@ meta_title = "Welcome"
 [collection blog]
 handle = "Blog\Post"
 as = posts
+where[] = "limit,3"
 relations[] = categories
 relations[] = author
 </october>
@@ -20,8 +21,7 @@ relations[] = author
                         <div class="jumbotron-intro">
                             <h1>Welcome to LAIKA for October CMS!</h1>
                             <p class="lead">
-                                This is the October CMS demo theme that explores the core features, rewritten for LAIKA. 
-                                You can use it as a foundation for your new website.
+                                This is the official October CMS demo theme, rebuilt with LAIKA. Explore familiar CMS features, discover how they work with Vue, and use this theme as a starting point for your next project.
                             </p>
                             <p>
                                 <a v-if="$components?.backendLink" :href="$components?.backendLink.get('backendUrl')" target="backend" class="btn btn-outline-light btn-pill">
@@ -50,7 +50,7 @@ relations[] = author
                 <img src="@/assets/images/logo-leaf.png" class="img-leaf" alt="October CMS" />
                 <h2>About This Page</h2>
                 <p class="lead">
-                    This page demonstrates the basic CMS features. Usually each page built with October CMS is a combination of a layout, page, partials and content blocks, although in simple cases you can just use a page without anything else.
+                    Building a website with LAIKA follows the familiar structure of an October CMS theme. A typical page consists of a layout, a page, partials and content blocks. With LAIKA, you can implement these using Vue Single-File Components alongside traditional October CMS templates.
                 </p>
             </div>
         </div>
@@ -62,7 +62,7 @@ relations[] = author
                         <div class="feature-content">
                             <div><div class="feature-pill"><span>CMS Feature</span></div></div>
                             <h3>Layouts</h3>
-                            <p>Layouts define the page scaffold. Layout files include everything that repeats on each page, such as the HTML, HEAD and BODY tags, CSS and JavaScript references. The page menu and footer in the Demo theme are defined in the layout as well. Layouts are optional — you can define everything right in a page file.</p>
+                            <p>Layouts define the shared structure of your website. With LAIKA, layouts are Vue components that provide a common structure for multiple pages. Navigation, headers and footers can be shared across your entire website, while Vue slots determine where the page content is rendered.</p>
                             <a href="https://docs.octobercms.com/3.x/cms/themes/layouts.html" target="_blank" class="btn btn-outline-primary btn-pill">Learn more about Layouts</a>
                         </div>
                     </div>
@@ -87,7 +87,7 @@ relations[] = author
                         <div class="feature-content">
                             <div><div class="feature-pill"><span>Included</span></div></div>
                             <h3>Pages</h3>
-                            <p>Pages hold the content for each URL. A page file defines the page URL and the page content. Pages are rendered inside layouts with the page tag that should be called in the layout code.</p>
+                            <p>Pages define the URLs and content of your website. LAIKA combines October CMS page configuration with Vue Single-File Components, allowing you to define routes, register CMS components and build reactive interfaces within the same file.</p>
                             <a href="https://docs.octobercms.com/3.x/cms/themes/pages.html" target="_blank" class="btn btn-outline-primary btn-pill">Learn more about Pages</a>
                         </div>
                     </div>
@@ -103,8 +103,7 @@ relations[] = author
                             <div><div class="feature-pill"><span>CMS Feature</span></div></div>
                             <h3>Partials</h3>
                             <p>
-                                Partials contain chunks of HTML code that are used anywhere throughout your website. They allow you to simplify the code of complex pages and reuse code in multiple places.
-                                Also, partials are an important part of the <a href="https://docs.octobercms.com/3.x/cms/ajax/introduction.html" target="_blank">built-in AJAX framework</a>.
+                                Partials allow you to split complex pages into smaller, reusable pieces. With LAIKA, you can create partials as Vue components, pass properties, emit events and use slots. Traditional October CMS partials can also be rendered on the server and included in your Vue application.
                             </p>
                             <a href="https://docs.octobercms.com/3.x/cms/themes/partials.html" target="_blank" class="btn btn-outline-primary btn-pill">Learn more about Partials</a>
                         </div>
@@ -121,8 +120,11 @@ relations[] = author
         <div class="actioncall">
             <div class="container">
                 <h3>There are more great CMS features!</h3>
-                <p class="lead">Visit the October CMS Documentation website to learn everything about the CMS features.</p>
-                <a href="https://octobercms.com/features" target="_blank" class="btn btn-primary btn-lg btn-pill">Learn more about October CMS</a>
+                <p class="lead">Explore how LAIKA connects Vue with October CMS components, AJAX handlers, Tailor, translations and more.</p>
+                <div class="d-flex flex-wrap justify-content-center gap-3">
+                    <a href="https://github.com/RatMD/laika-plugin#readme" target="_blank" rel="noopener" class="btn btn-primary btn-lg btn-pill">Learn more about LAIKA</a>
+                    <a href="https://octobercms.com/" target="_blank" rel="noopener" class="btn btn-outline-primary btn-lg btn-pill">Visit October CMS</a>
+                </div>
                 <div class="actioncall-decoration-1"></div>
                 <div class="actioncall-decoration-2"></div>
                 <div class="actioncall-decoration-3"></div>
@@ -142,18 +144,11 @@ relations[] = author
 </template>
 
 <script lang="ts" setup>
-import { computed } from 'vue';
 import HomeLayout from '@/layouts/Home.vue';
 import BlogPostCard from '@/partials/blog/BlogPostCard.vue';
 
 // Define Component
 defineOptions({ layout: HomeLayout });
-
-// States
-const latestPosts = computed<any[]>(() => {
-    //{% set latestPosts = blog.limit(3).get %}
-    return [];
-});
 </script>
 
 <style lang="css" scoped>

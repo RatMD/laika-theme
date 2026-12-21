@@ -8,7 +8,7 @@ meta_title = "Search - Wiki"
 handle = "Page\Article"
 as = articles
 paginate = 4
-where[] = "searchWhere,$term,title,content"
+where[] = "searchWhere,$term,[title,content]"
 
 [resources]
 vars[activeNavLink] = "wiki"

@@ -1,6 +1,6 @@
 {
-  "_vendor-H6ffgKkf.js": {
-    "file": "assets/vendor-H6ffgKkf.js",
+  "_vendor-DwyA4cHE.js": {
+    "file": "assets/vendor-DwyA4cHE.js",
     "name": "vendor"
   },
   "assets/images/avatars/avatar-1.png": {
@@ -192,15 +192,15 @@
     "src": "node_modules/slick-carousel/slick/fonts/slick.woff"
   },
   "resources/theme.ts": {
-    "file": "assets/theme-BPm9AZ1g.js",
+    "file": "assets/theme-_PRdGG-m.js",
     "name": "theme",
     "src": "resources/theme.ts",
     "isEntry": true,
     "imports": [
-      "_vendor-H6ffgKkf.js"
+      "_vendor-DwyA4cHE.js"
     ],
     "css": [
-      "assets/theme-CB9kanWf.css"
+      "assets/theme-DF_wQKVG.css"
     ],
     "assets": [
       "assets/logo-s3S5vjY6.svg",

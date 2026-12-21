@@ -2,5 +2,7 @@ name: "Laika Demonstration"
 description: 'Demo October CMS theme. Demonstrates the basic concepts of the front-end theming using LAIKA: layouts, pages, partials, components, content blocks, AJAX and Vue framework.'
 author: RatMD
 authorCode: RatMD
-code: "LaikaDemo"
+code: "Laika"
 homepage: 'https://octobercms.com'
+require:
+    - RatMD.Laika

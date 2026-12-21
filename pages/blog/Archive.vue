@@ -19,7 +19,7 @@ vars[activeNavLink] = 'blog'
 </october>
 
 <template>
-    {{ $october.setPlaceholder('pageTitle', `Articles from ${$components?.blog.get('month')} / ${$components?.blog.get('year')}`) }}
+    {{ $october.setPlaceholder('pageTitle', `Articles from ${dayjs().date(1).month(Number($components?.blog.get('month')) - 1).format('MMMM')} ${$components?.blog.get('year')}`) }}
     <template v-if="$components?.blog.get('posts', [])">
         <BlogPostCard v-for="post of $components?.blog.get('posts', [] as any).data" :key="post.id" :post="post" banner-css="banner-lg" />
         <Pagination v-bind="$components?.blog.get('posts', [] as any)" />
@@ -27,6 +27,7 @@ vars[activeNavLink] = 'blog'
 </template>
 
 <script lang="ts" setup>
+import dayjs from '@/resources/support/dayjs';
 import BlogLayout from '@/layouts/Blog.vue';
 import BlogPostCard from '@/partials/blog/BlogPostCard.vue';
 import Pagination from '@/partials/Pagination.vue';

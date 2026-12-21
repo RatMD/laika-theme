@@ -1,2 +1,13 @@
 v0.1.0:
     - "Initial Release"
+v0.1.1:
+    - "Minor Changes"
+v0.1.2:
+    - "Minor Changes"
+    - "Add: Provide four JSON endpoints for blog posts, authors and categories."
+    - "Add: List monthly archives in the blog sidebar."
+    - "Update: Require LAIKA 0.1.2, document October.Demo and build assets for ratmd-laika."
+    - "Update: Refresh the homepage copy and show up to three recent posts."
+    - "Fix: Restore blog and wiki galleries, content search and RSS links."
+    - "Fix: Restore the sidebar fallback and correct dates, archive titles and About page spacing."
+    - "Remove: Drop the unused homepage post placeholder."

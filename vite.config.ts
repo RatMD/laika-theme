@@ -21,11 +21,9 @@ export default defineConfig(() => {
         }
     }
 
-    const base = __dirname;
-    const theme = path.basename(__dirname);
-
     return {
-        base: `/themes/${theme}/assets/build/`,
+        // October resolves the theme's public path from the manifest at runtime.
+        base: './',
         publicDir: false,
         css: {
             preprocessorOptions: {
@@ -40,7 +38,7 @@ export default defineConfig(() => {
                 input: [
                     'resources/theme.ts'
                 ],
-                hotFile: path.join(base, 'assets', '.hot'),
+                hotFile: path.join(__dirname, 'assets', '.hot'),
                 refresh: {
                     paths: [
                         './**/*',
@@ -72,7 +70,7 @@ export default defineConfig(() => {
                 host: env('VITE_HOST', '0.0.0.0'),
             },
             allowedHosts: env('VITE_HOST', null) ? [ env('VITE_HOST') ] : [],
-            https: env('VITE_HTTPS', false) ? {
+            https: ['true', '1'].includes(String(env('VITE_HTTPS')).toLowerCase()) ? {
                 key: fs.readFileSync(env('VITE_HTTPS_KEY') as string, 'utf-8'),
                 cert: fs.readFileSync(env('VITE_HTTPS_CERT') as string, 'utf-8'),
             }: void 0

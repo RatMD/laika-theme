@@ -29,11 +29,11 @@
             <div class="card-footer">
                 <div class="card-meta">
                     <div class="meta-item meta-date text-icon text-icon-date" v-dayjs="props.post.published_at_date">
-                        D MMM. YYYY
+                        D MMM YYYY
                     </div>
                     <template v-if="props.post.author">
                         <div class="meta-item meta-divider">
-                            &bull;
+                            &nbsp;&bull;&nbsp;
                         </div>
                         <div class="meta-item meta-author text-icon text-icon-author">
                             By <a :href="$october.page('blog/author', { slug: post.author.slug })" class="position-relative z-3 ">

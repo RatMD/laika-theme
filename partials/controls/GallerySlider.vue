@@ -1,30 +1,29 @@
 <template>
-    <div v-if="images.length" :id="carouselId" class="carousel slide control-gallery-slider" data-bs-ride="carousel">
-        <div class="carousel-inner">
-            <div v-for="(image, index) in images" :key="image.source" :class="['carousel-item', { active: index === 0 }]">
-                <a :href="image.source" target="_blank">
-                    <img :src="image.resized" class="d-block w-100" :alt="image.title" />
+    <div v-if="images.length" class="control-gallery-slider">
+        <div class="row g-3">
+            <div v-for="image in visibleImages" :key="image.source" class="col-12 col-sm-6 col-lg-4">
+                <a :href="image.source" target="_blank" rel="noopener">
+                    <img :src="image.source" class="w-100 rounded shadow-sm object-fit-cover"
+                        :style="{ aspectRatio: width + ' / ' + height, objectFit: 'cover' }"
+                        :alt="image.title || image.description || 'Gallery image'" />
                 </a>
-                <div v-if="image.title || image.description" class="carousel-caption d-none d-md-block">
-                    <h3 v-if="image.title">{{ image.title }}</h3>
-                    <p v-if="image.description">{{ image.description }}</p>
-                </div>
+                <h3 v-if="image.title">{{ image.title }}</h3>
+                <p v-if="image.description">{{ image.description }}</p>
             </div>
         </div>
-        <button v-if="images.length > 1" class="carousel-control-prev" type="button" :data-bs-target="`#${carouselId}`" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-        </button>
-        <button v-if="images.length > 1" class="carousel-control-next" type="button" :data-bs-target="`#${carouselId}`" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-        </button>
+        <div v-if="pages > 1" class="d-flex justify-content-center gap-2 my-3">
+            <button type="button" class="btn btn-sm btn-light" aria-label="Previous" @click="page = (page + pages - 1) % pages">‹</button>
+            <button v-for="n in pages" :key="n" type="button" class="btn btn-sm"
+                :class="page === n - 1 ? 'btn-primary' : 'btn-light'" :aria-current="page === n - 1 ? 'page' : undefined"
+                @click="page = n - 1">{{ n }}</button>
+            <button type="button" class="btn btn-sm btn-light" aria-label="Next" @click="page = (page + 1) % pages">›</button>
+        </div>
     </div>
 </template>
 
 <script lang="ts" setup>
 import { useOctober } from '@rat.md/laika';
-import { computed, useId } from 'vue';
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue';
 
 interface GalleryImage {
     path?: string;
@@ -43,7 +42,6 @@ const props = withDefaults(defineProps<{
 });
 
 const october = useOctober();
-const carouselId = `gallery-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
 const fallbackImages = Object.values(import.meta.glob('@/assets/images/stock/*.png', {
     eager: true,
     import: 'default',
@@ -53,34 +51,30 @@ const images = computed(() => {
     const sourceImages = props.gallery.length ? props.gallery : fallbackImages;
     return sourceImages.map((image) => {
         const rawPath = typeof image === 'string' ? image : (image.path ?? '');
-        const source = rawPath.startsWith('http') || rawPath.startsWith('/themes/')
+        const source = rawPath.startsWith('http') || rawPath.startsWith('/themes/') || rawPath.startsWith('/storage/')
             ? rawPath
             : october.media(rawPath);
         return {
             source,
-            resized: october.resize(source, props.width, props.height, { extension: 'png', mode: 'crop' }),
             title: typeof image === 'string' ? '' : (image.title ?? ''),
             description: typeof image === 'string' ? '' : (image.description ?? ''),
         };
     });
 });
-</script>
 
-<style lang="css" scoped>
-.control-gallery-slider {
-    margin-right: -10px;
-    margin-left: -10px;
+const page = ref(0);
+const perPage = ref(3);
+const pages = computed(() => Math.ceil(images.value.length / perPage.value));
+const visibleImages = computed(() => images.value.slice(page.value * perPage.value, (page.value + 1) * perPage.value));
 
-    .carousel-item {
-        padding: 10px;
-
-        a {
-            display: block;
-            overflow: hidden;
-            border-radius: 6px;
-            outline: none;
-            box-shadow: 0 0 10px rgba(129, 138, 166, 0.21);
-        }
-    }
+function updateSize() {
+    perPage.value = window.innerWidth < 576 ? 1 : window.innerWidth < 992 ? 2 : 3;
 }
-</style>
+
+watch([images, perPage], () => { page.value = 0; });
+onMounted(() => {
+    updateSize();
+    window.addEventListener('resize', updateSize);
+});
+onUnmounted(() => window.removeEventListener('resize', updateSize));
+</script>

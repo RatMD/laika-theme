@@ -10,7 +10,7 @@
 
     <div class="sidebar-about">
         <h3>About Us</h3>
-        <div v-if="$components?.blogConfig.get('about_this_blog', '') !== ''" v-html="$components?.blogConfig.get('about_this_blog')" />
+        <div v-if="$components?.blogConfig.get('about_this_blog')" v-html="$components?.blogConfig.get('about_this_blog')" />
         <p v-else class="text-secondary">
             Customize this section to tell your visitors a little bit about your publication, writers, content, or something else entirely. Totally up to you.
         </p>
@@ -32,12 +32,28 @@
         </ul>
     </div>
 
+    <div class="sidebar-archives">
+        <h3>Archives</h3>
+        <ul class="bullet-list">
+            <li v-for="date in $components?.blogArchives?.get('items', [] as ArchiveDate[])" :key="date.published_at_year + '-' + date.published_at_month">
+                <Link page="blog/archive" :params="{ year: date.published_at_year, month: date.published_at_month }">
+                    {{ dayjs(new Date(date.published_at_year, date.published_at_month - 1, 1)).format('MMMM YYYY') }}
+                </Link>
+            </li>
+        </ul>
+    </div>
 </template>
 
 <script lang="ts" setup>
 import { Link, usePayload } from '@rat.md/laika';
 import { computed } from 'vue';
+import dayjs from '@/resources/support/dayjs';
 import SocialLinks from '@/partials/elements/SocialLinks.vue';
+
+interface ArchiveDate {
+    published_at_year: number;
+    published_at_month: number;
+}
 
 const { page } = usePayload();
 const activeBlogCategory = computed<string>(() => {

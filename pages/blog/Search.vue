@@ -13,8 +13,8 @@ handle = "Blog\Config"
 [collection blog]
 handle = "Blog\Post"
 as = posts
-paginate = 5
-where[] = "searchWhere,$term,title,content"
+paginate = 16
+where[] = "searchWhere,$term,[title,content]"
 relations[] = categories
 relations[] = author
 
