@@ -2,6 +2,7 @@
     "version": "0.1.2",
     "type": "module",
     "main": "resources/theme.ts",
+    "description": "The official OctoberCMS demo theme, reimagined with Vue3, TypeScript and Laika. A practical starting point for your next adventure.",
     "private": true,
     "scripts": {
         "dev": "vite dev --host --cors",
