@@ -3,6 +3,7 @@ composer.phar
 bootstrap/ssr
 node_modules/
 build/
+!/assets/build/
 dist/
 docs/.vitepress/cache/
 docs/.vitepress/dist/
@@ -53,6 +54,7 @@ storage/*.key
 .phpunit.result.cache
 .phpstorm.meta.php
 .vite
+!/assets/build/.vite/
 .vscode
 .zed
 
