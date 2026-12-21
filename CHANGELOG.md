@@ -1,6 +1,10 @@
 LAIKA Demo Theme / Changelog
 ============================
 
+## Version 0.1.3 (Alpha)
+- Update: Require RatMD.Laika ^0.1.3.
+- Fix: Allow Composer Installers 2.x alongside 1.x.
+
 ## Version 0.1.2 (Alpha)
 - Add: Provide four JSON endpoints for blog posts, authors and categories.
 - Add: List monthly archives in the blog sidebar.

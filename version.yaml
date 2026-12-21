@@ -12,3 +12,6 @@ v0.1.2:
     - "Fix: Restore blog and wiki galleries, content search and RSS links."
     - "Fix: Restore the sidebar fallback and correct dates, archive titles and About page spacing."
     - "Remove: Drop the unused homepage post placeholder."
+v0.1.3:
+    - "Update: Require RatMD.Laika ^0.1.3."
+    - "Fix: Allow Composer Installers 2.x alongside 1.x."
