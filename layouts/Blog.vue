@@ -104,6 +104,8 @@ import BlogSidebar from '@/partials/blog/BlogSidebar.vue';
 import SiteFooter from '@/partials/site/SiteFooter.vue';
 import SiteNavMobile from '@/partials/site/SiteNavMobile.vue';
 import SiteHowItsMade from '@/partials/site/SiteHowItsMade.vue';
+
+defineProps<{ activeNavLink?: string }>();
 </script>
 
 <style lang="css">
