@@ -21,6 +21,7 @@ Object.assign(window, {
  */
 async function main() {
     createLaikaApp({
+        navigation: { interceptLinks: true },
         title(title: string) { return `October CMS${title ? (' - ' + title) : ''}`; },
         resolve(name: string) {
             name = (name.endsWith('.vue') ? name.slice(0, -4) : name).toLowerCase();

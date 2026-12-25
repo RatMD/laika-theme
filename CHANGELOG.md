@@ -1,6 +1,10 @@
 LAIKA Demo Theme / Changelog
 ============================
 
+## Version 0.1.4 (Alpha)
+- Add: Route ordinary internal Vue links through Laika with history, scroll and focus restoration.
+- Update: Require RatMD.Laika and @rat.md/laika ^0.1.4.
+
 ## Version 0.1.3 (Alpha)
 - Update: Require RatMD.Laika ^0.1.3.
 - Fix: Allow Composer Installers 2.x alongside 1.x.

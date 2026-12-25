@@ -30,11 +30,11 @@ Visit [laika.works](laika.works) for more details.
 
 ## Installation
 
-From the root of your October CMS project, install the plugin and the published theme:
+From the root of your October CMS project, install the plugin and fetch the demo theme from GitHub:
 
 ```sh
 php artisan plugin:install RatMD.Laika
-php artisan theme:install RatMD.Laika
+php artisan theme:install RatMD.Laika --from=git@github.com:RatMD/laika-theme.git
 ```
 
 Skip the first command if the plugin is already installed. Preview **Laika Demonstration**
@@ -58,7 +58,7 @@ Keep the October CMS preview open while Vite runs. Stop the development server a
 
 ## Documentation
 
-See [Laika themes](https://laika.works/docs/themes) and [Create your first theme](https://laika.works/docs/first-theme).
+See [Demo Theme](https://laika.works/docs/demo-theme) and [Create your first theme](https://laika.works/docs/first-theme).
 
 ## Testing
 

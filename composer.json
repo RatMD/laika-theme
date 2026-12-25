@@ -1,13 +1,23 @@
 {
     "name": "ratmd/laika-theme",
-    "version": "0.1.3",
     "type": "october-theme",
+    "version": "0.1.4",
     "description": "The official OctoberCMS demo theme, reimagined with Vue3, TypeScript and Laika. A practical starting point for your next adventure.",
-    "keywords": ["october", "cms", "demo", "theme"],
+    "keywords": [
+        "october", 
+        "cms", 
+        "demo", 
+        "theme",
+        "laika"
+    ],
+    "homepage": "https://laika.works",
+    "license": "MIT",
     "authors": [
         {
             "name": "Sam",
-            "email": "sam@rat.md"
+            "email": "sam@rat.md",
+            "homepage": "https://rat.md",
+            "role": "Developer"
         },
         {
             "name": "Alexey Bobkov",
@@ -20,10 +30,16 @@
             "role": "Co-founder"
         }
     ],
+    "support": {
+        "email": "info@rat.md",
+        "docs": "https://laika.works",
+        "source": "https://www.github.com/RatMD/laika-theme",
+        "issues": "https://www.github.com/RatMD/laika-theme/issues"
+    },
     "require": {
         "php": "^8.4",
         "composer/installers": "^1.0 || ^2.0",
-        "ratmd/laika-plugin": "^0.1.3"
+        "ratmd/laika-plugin": "^0.1.4"
     },
     "extra": {
         "branch-alias": {

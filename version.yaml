@@ -13,5 +13,10 @@ v0.1.2:
     - "Fix: Restore the sidebar fallback and correct dates, archive titles and About page spacing."
     - "Remove: Drop the unused homepage post placeholder."
 v0.1.3:
+    - "Minor Changes"
     - "Update: Require RatMD.Laika ^0.1.3."
     - "Fix: Allow Composer Installers 2.x alongside 1.x."
+v0.1.4:
+    - "Minor Changes"
+    - "Add: Route ordinary internal Vue links through Laika with history, scroll and focus restoration."
+    - "Update: Require RatMD.Laika and @rat.md/laika ^0.1.4."
