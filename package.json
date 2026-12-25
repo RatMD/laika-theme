@@ -1,9 +1,24 @@
 {
-    "version": "0.1.4",
+    "name": "@rat.md/laika-theme",
     "type": "module",
-    "main": "resources/theme.ts",
+    "version": "0.1.4",
     "description": "The official OctoberCMS demo theme, reimagined with Vue3, TypeScript and Laika. A practical starting point for your next adventure.",
+    "keywords": [
+        "october", 
+        "cms", 
+        "demo", 
+        "theme",
+        "laika"
+    ],
+    "homepage": "https://laika.works",
+    "license": "MIT",
     "private": true,
+    "author": "Sam <sam@rat.md> (https://rat.md)",
+    "bugs": {
+        "url": "https://www.github.com/RatMD/orbit-theme/issues",
+        "email": "info@rat.md"
+    },
+    "main": "resources/theme.ts",
     "scripts": {
         "dev": "vite dev --host --cors",
         "build": "run-p type-check build-only",
