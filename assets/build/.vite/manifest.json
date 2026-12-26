@@ -1,6 +1,6 @@
 {
-  "_vendor-DgS-TdUC.js": {
-    "file": "assets/vendor-DgS-TdUC.js",
+  "_vendor-CcbvY10d.js": {
+    "file": "assets/vendor-CcbvY10d.js",
     "name": "vendor"
   },
   "assets/images/avatars/avatar-1.png": {
@@ -192,12 +192,12 @@
     "src": "node_modules/slick-carousel/slick/fonts/slick.woff"
   },
   "resources/theme.ts": {
-    "file": "assets/theme-DJC5enux.js",
+    "file": "assets/theme-B-XuqESi.js",
     "name": "theme",
     "src": "resources/theme.ts",
     "isEntry": true,
     "imports": [
-      "_vendor-DgS-TdUC.js"
+      "_vendor-CcbvY10d.js"
     ],
     "css": [
       "assets/theme-CdYnuMXt.css"
