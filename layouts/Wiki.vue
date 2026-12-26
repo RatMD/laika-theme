@@ -2,9 +2,12 @@
 description = "Wiki layout"
 
 [backendLink]
+render = 0
 
 [sitePicker]
 eager[] = isEnabled
+lazy[] = sites
+render = 0
 
 [collection wikiNav]
 handle = "Page\Article"

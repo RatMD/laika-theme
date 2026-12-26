@@ -1,7 +1,7 @@
 {
     "name": "@rat.md/laika-theme",
     "type": "module",
-    "version": "0.1.4",
+    "version": "0.2.0",
     "description": "The official OctoberCMS demo theme, reimagined with Vue3, TypeScript and Laika. A practical starting point for your next adventure.",
     "keywords": [
         "october", 
@@ -28,7 +28,7 @@
         "type-check": "vue-tsc --noEmit -p tsconfig.json --composite false"
     },
     "dependencies": {
-        "@rat.md/laika": "^0.1.4",
+        "@rat.md/laika": "^0.2.0",
         "bootstrap": "^5.3.0",
         "bootstrap-icons": "^1.10",
         "dayjs": "^1.11.19",

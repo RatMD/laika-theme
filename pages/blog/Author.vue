@@ -4,8 +4,11 @@ layout = "Default.vue"
 title = "Display a Blog Author"
 
 [section author]
+required = 1
 handle = "Blog\Author"
 identifier = "slug"
+fields = "title,slug,avatar,role,about"
+relationFields[social_links] = "title,platform,url"
 relations[] = social_links
 
 [collection blogCategories]
@@ -20,6 +23,11 @@ as = posts
 paginate = 5
 whereParams[slug] = "{{ :slug }}"
 where[] = "whereRelation,author,slug,$slug"
+fields = "id,title,slug,featured_text,published_at_date"
+relationFields[categories] = "id,title,slug"
+relationFields[author] = "title,slug"
+relationFields[banner] = path
+relations[] = banner
 relations[] = categories
 relations[] = author
 

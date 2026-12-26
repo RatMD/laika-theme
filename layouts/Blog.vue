@@ -10,9 +10,12 @@ where[] = "orderBy,published_at_month,desc"
 where[] = "limit,24"
 
 [backendLink]
+render = 0
 
 [sitePicker]
 eager[] = isEnabled
+lazy[] = sites
+render = 0
 
 [collection blogCategories]
 handle = "Blog\Category"

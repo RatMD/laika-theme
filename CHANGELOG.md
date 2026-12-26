@@ -1,6 +1,11 @@
 LAIKA Demo Theme / Changelog
 ============================
 
+## Version 0.2.0 (Alpha)
+- Update: Require RatMD.Laika and `@rat.md/laika` ^0.2.0.
+- Update: Use native blog pagination, public field lists and required detail records.
+- Update: Declare nested About page relations, load sites on demand and defer unused HTML.
+
 ## Version 0.1.4 (Alpha)
 - Add: Route ordinary internal Vue links through Laika with history, scroll and focus restoration.
 - Update: Require RatMD.Laika and @rat.md/laika ^0.1.4.
@@ -20,7 +25,7 @@ LAIKA Demo Theme / Changelog
 - Remove: Drop the unused homepage post placeholder.
 
 ## Version 0.1.1 (Alpha)
-- Update: Minor changes
+- Info: Minor changes.
 
 ## Version 0.1.0 (Alpha)
-- Initial Release
+- Info: Initial release.

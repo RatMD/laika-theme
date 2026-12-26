@@ -5,7 +5,8 @@ title = "About Page"
 meta_title = "{{ aboutpage.title }}"
 
 [section aboutpage]
-eager[] = blocks
+relations[] = blocks.metrics
+relations[] = blocks.members.social_links
 handle = "Page\About"
 
 [resources]

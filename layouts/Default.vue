@@ -2,9 +2,12 @@
 description = "Default layout"
 
 [backendLink]
+render = 0
 
 [sitePicker]
 eager[] = isEnabled
+lazy[] = sites
+render = 0
 
 [section footerNav]
 eager[] = items.toNested

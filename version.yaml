@@ -20,3 +20,8 @@ v0.1.4:
     - "Minor Changes"
     - "Add: Route ordinary internal Vue links through Laika with history, scroll and focus restoration."
     - "Update: Require RatMD.Laika and @rat.md/laika ^0.1.4."
+v0.2.0:
+    - "Minor Changes"
+    - "Update: Require RatMD.Laika and @rat.md/laika ^0.2.0."
+    - "Update: Use native blog pagination, public field lists, required records and explicit About block relations."
+    - "Update: Declare lazy site picker values and defer unused component markup."

@@ -5,9 +5,15 @@ title = "Display a Blog Post"
 meta_title = "{{ blog.title }} - Blog"
 
 [section post]
+required = 1
 handle = "Blog\Post"
 identifier = "id"
-relations[] = author
+fields = "id,title,slug,entry_type,content,published_at_date"
+relationFields[author] = "title,slug,avatar,role,about"
+relationFields[author.social_links] = "title,platform,url"
+relationFields[banner] = path
+relationFields[categories] = "id,title,slug"
+relationFields[gallery] = "path,title,description"
 relations[] = author.social_links
 relations[] = banner
 relations[] = categories

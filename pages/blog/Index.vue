@@ -7,6 +7,11 @@ title = "Blog"
 handle = "Blog\Post"
 as = posts
 paginate = 5
+fields = "id,title,slug,featured_text,published_at_date"
+relationFields[categories] = "id,title,slug"
+relationFields[author] = "title,slug"
+relationFields[banner] = path
+relations[] = banner
 relations[] = categories
 relations[] = author
 </october>

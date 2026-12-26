@@ -4,8 +4,10 @@ layout = "Blog.vue"
 title = "Display a Blog Category"
 
 [section category]
+required = 1
 handle = "Blog\Category"
 identifier = "id"
+fields = "id,title,slug"
 
 [collection blog]
 handle = "Blog\Post"
@@ -13,6 +15,11 @@ as = posts
 paginate = 16
 whereParams[slug] = "{{ :slug }}"
 where[] = "whereRelation,categories,slug,$slug"
+fields = "id,title,slug,featured_text,published_at_date"
+relationFields[categories] = "id,title,slug"
+relationFields[author] = "title,slug"
+relationFields[banner] = path
+relations[] = banner
 relations[] = categories
 relations[] = author
 

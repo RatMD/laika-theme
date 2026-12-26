@@ -5,6 +5,7 @@ title = "Wiki Article"
 meta_title = "{{ wiki.title }}"
 
 [section wiki]
+required = 1
 handle = "Page\Article"
 identifier = "id"
 relations[] = external_links
