@@ -1,7 +1,7 @@
 {
     "name": "ratmd/laika-theme",
     "type": "october-theme",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "The official OctoberCMS demo theme, reimagined with Vue3, TypeScript and Laika. A practical starting point for your next adventure.",
     "keywords": [
         "october", 

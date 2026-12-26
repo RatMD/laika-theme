@@ -25,3 +25,7 @@ v0.2.0:
     - "Update: Require RatMD.Laika and @rat.md/laika ^0.2.0."
     - "Update: Use native blog pagination, public field lists, required records and explicit About block relations."
     - "Update: Declare lazy site picker values and defer unused component markup."
+v0.2.1:
+    - "Minor Changes"
+    - "Update: Require @rat.md/laika ^0.2.1."
+    - "Fix: Prevent stale blog headings from appearing above posts after navigation."

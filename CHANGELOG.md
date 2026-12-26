@@ -1,6 +1,10 @@
 LAIKA Demo Theme / Changelog
 ============================
 
+## Version 0.2.1 (Alpha)
+- Update: Require `@rat.md/laika` ^0.2.1.
+- Fix: Prevent stale blog headings from appearing above posts after navigation.
+
 ## Version 0.2.0 (Alpha)
 - Update: Require RatMD.Laika and `@rat.md/laika` ^0.2.0.
 - Update: Use native blog pagination, public field lists and required detail records.
