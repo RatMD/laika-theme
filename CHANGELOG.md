@@ -1,6 +1,11 @@
 LAIKA Demo Theme / Changelog
 ============================
 
+## Version 0.2.2 (Alpha)
+- Update: Require `@rat.md/laika` ^0.2.2 and rebuild the demo assets.
+- Fix: Use laika.js 0.2.2 to restore server head tags when Vue removes an override.
+- Fix: Report the current demo theme version in October CMS.
+
 ## Version 0.2.1 (Alpha)
 - Update: Require `@rat.md/laika` ^0.2.1.
 - Fix: Prevent stale blog headings from appearing above posts after navigation.

@@ -1,18 +1,23 @@
+[![LAIKA Logo](https://raw.githubusercontent.com/RatMD/laika-theme/master/.github/logo.png)](https://laika.works)
+
 RatMD.Laika - OctoberCMS Demonstration Theme
 ============================================
 
-This theme rebuilds the October CMS demo with [RatMD.Laika](https://github.com/RatMD/laika-plugin)
-and [laika.js](https://github.com/RatMD/laika.js). Start with a familiar page, then open its Vue
-file to see how October supplies the data and Vue renders it.
+**Laika** lets you pair the power of OctoberCMS with the ease of Vue 3. Inspired by Inertia, Laika
+brings your two favourites together without the headache of managing two routers.
 
-Visit [laika.works](laika.works) for more details.
+Next stop, the Moon! ... Or visit [laika.works](https://laika.works/) first for more details.
 
-- [RatMD.Laika](https://github.com/RatMD/laika-plugin) (OctoberCMS Plugin) 
-- [@rat.md/laika](https://github.com/RatMD/laika.js) (TypeScript library) 
-- [RatMD.Laika](https://github.com/RatMD/laika-theme) (OctoberCMS Demo Template) 
+You're currently looking at the **RatMD.Laika** template, which rebuilds the October CMS demo with 
+Laika. Explore the [live demo](https://demo.laika.works/) or follow the [demo walkthrough](https://laika.works/docs/demo-theme).
+
+- [RatMD.Laika](https://github.com/RatMD/laika-plugin) (October CMS plugin)
+- [@rat.md/laika](https://github.com/RatMD/laika.js) (TypeScript library)
+- [RatMD.Laika](https://github.com/RatMD/laika-theme) (October CMS demo theme) **← You’re here**
 
 > [!CAUTION]
-> The Laika project is still experimental. Check for breaking changes before upgrading.
+> The Laika project is still experimental. Check the
+> [upgrade guides](https://laika.works/docs/upgrade-guides) for breaking changes before updating.
 
 ## Features
 
@@ -24,9 +29,10 @@ Visit [laika.works](laika.works) for more details.
 
 ## Requirements
 
-- October CMS 4.2+ (Recommended: 4.4+), using PHP 8.4+ with RatMD.Laika.
+- PHP 8.4+ and October CMS 4.2+ (4.4+ recommended) with RatMD.Laika 0.2.1.
 - Keep `October.Demo` enabled for `demoTodo` and `backendLink`.
-- Development: node.js 22+, with npm and vite.
+- Demo 0.2.2 uses `@rat.md/laika` `^0.2.2` and Vue 3.5.
+- To rebuild the theme, use Node.js 24+ with npm and Vite 7.
 
 ## Installation
 
@@ -42,23 +48,26 @@ in the October CMS backend to explore it without changing your live theme.
 
 ## Usage
 
-Open [pages/Index.vue](pages/Index.vue) and follow its layout to [layouts/Home.vue](layouts/Home.vue).
+Open [pages/Index.vue](pages/Index.vue) and follow it to [layouts/Home.vue](layouts/Home.vue).
 Then compare [pages/Components.vue](pages/Components.vue) with [pages/Ajax.vue](pages/Ajax.vue)
 to see how a CMS component and a PHP handler work in Vue.
 
 To edit the frontend, run these commands from `themes/ratmd-laika`:
 
 ```sh
-npm ci
+npm install
 npm run dev
 ```
+
+Once `package-lock.json` matches `package.json`, you can use `npm ci` for a clean install.
 
 Keep the October CMS preview open while Vite runs. Stop the development server and run
 `npm run build` to regenerate the production assets in `assets/build`.
 
 ## Documentation
 
-See [Demo Theme](https://laika.works/docs/demo-theme) and [Create your first theme](https://laika.works/docs/first-theme).
+See [Demo Theme](https://laika.works/docs/demo-theme) and
+[Create your first theme](https://laika.works/docs/first-theme).
 
 ## Testing
 
